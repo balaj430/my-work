@@ -1,0 +1,29 @@
+
+.heading{
+ text-align: center;
+ background-color: green;
+ border: 20px solid green;
+}
+.Food-card BUTTON{
+    padding: 5px;
+    border: none;
+    background-color: green;
+    color: white;
+    outline: none;
+ cursor: pointer;
+}
+.item{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 30px 20px;
+    grid-column-gap: 20px;
+    grid-row-gap: 30px;
+}
+.food-card img{
+    width: 300px;
+    height: 300px;
+}
+.food-card h3{
+padding: 5px;
+text-align: left
+}
